@@ -18,8 +18,8 @@ public class Main {
         manager.addCharacter(new Character("Athena", CharacterType.ARCHER, 4));
 
         // 2 karakter baru untuk Sprint #3
-        //manager.addCharacter(new Character("Srikandi", CharacterType.ARCHER, 6));
-        //manager.addCharacter(new Character("Bima", CharacterType.WARRIOR, 7));
+        manager.addCharacter(new Character("Srikandi", CharacterType.ARCHER, 6));
+        manager.addCharacter(new Character("Bima", CharacterType.WARRIOR, 7));
 
         // 2. Jalankan GUI dengan aman di Event Dispatch Thread
         SwingUtilities.invokeLater(() -> {
